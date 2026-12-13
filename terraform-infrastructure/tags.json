@@ -1,0 +1,20 @@
+{
+    "TagSet": [
+        {
+            "Key": "Project",
+            "Value": "Level5-DR"
+        },
+        {
+            "Key": "Environment",
+            "Value": "DR"
+        },
+        {
+            "Key": "ManagedBy",
+            "Value": "Terraform"
+        },
+        {
+            "Key": "Purpose",
+            "Value": "Terraform Remote State"
+        }
+    ]
+}
